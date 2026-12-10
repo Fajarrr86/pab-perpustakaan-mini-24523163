@@ -1,7 +1,8 @@
 # Kuis PAB — Perpustakaan Mini (Starter)
 
 Proyek starter untuk Kuis Pengembangan Aplikasi Bergerak (SIF502), studi kasus
-**Perpustakaan Mini**. Baca naskah soal kuis sebelum mulai.
+**Perpustakaan Mini**. Baca naskah soal kuis sebelum mulai:
+[Naskah-Soal-Perpustakaan-Mini.pdf](Naskah-Soal-Perpustakaan-Mini.pdf).
 
 > Saat mengumpulkan, ganti seluruh isi README ini dengan jawaban yang diminta
 > pada Bagian I naskah soal (maksimal 3 baris).
